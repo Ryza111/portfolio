@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Education</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="education.html" class="active">Education</a></li>
+            <li><a href="skills.html">Skill</a></li>
+            <li><a href="mywork.html">My Work</a></li>
+            <li><a href="contacts.html">Contacts</a></li>
+        </ul>
+    </nav>
+
+    <section id="education">
+        <h1 class="headings">MY EDUCATION</h1>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img src="img/elem.jpeg" alt="Elementary">
+                <h2>Elementary</h2>
+                <p>
+                    Gines Elementary School
+                    <br>Graduate 2016-2017</br>
+                </p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/HIGHSCHOOL.jpg" alt="High School">
+                <h2>High School</h2>
+                <p>
+                    Lambunao National High School
+                    <br> Graduate 2020-2021 </br>
+                    Senior High School 
+                    <br> 2022-2023</br>
+                </p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/college.jpg" alt="College">
+                <h2>College</h2>
+                <p>
+                    West Visayas State University -
+                    Lambunao Campus
+                    <br>
+                    Still Studying </br>
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <script>
+        const navLinks = document.querySelectorAll(".navbar ul li a");
+
+        navLinks.forEach(link => {
+            link.addEventListener("click", function () {
+
+                navLinks.forEach(nav => {
+                    nav.classList.remove("active");
+                });
+
+                this.classList.add("active");
+            });
+        });
+    </script>
+
+</body>
+
+</html>
