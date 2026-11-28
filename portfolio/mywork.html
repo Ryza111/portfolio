@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Work</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skill</a></li>
+            <li><a href="mywork.html" class="active">My Work</a></li>
+            <li><a href="contacts.html">Contacts</a></li>
+        </ul>
+    </nav>
+
+    <section id="contacts">
+        <h1 class="headings">CONTACTS</h1>
+
+
+        <div class="work">
+
+            <div class="work-item">
+                <img src="img/p1.png" alt="Project 1">
+                <div class="work-info">
+                    <h3>Project 1- We Bare Bear Single Page</h3>
+                    <p>This is my first single-page website project inspired by the animated series *We Bare Bears*. It features the three main characters, Grizzly, Panda, and Ice Bear, along with a colorful background inspired by their home. Through this project, I practiced creating website layouts, adding images, and applying design elements using HTML and CSS. It was a fun learning experience that helped me improve my creativity and basic web development skills.</p>
+                    <a href="https://github.com/Ryza111/Webarebears" target="_blank">View on GitHub</a>
+                </div>
+            </div>
+
+            <div class="work-item">
+                <img src="img/p3.png" alt="Project 2">
+                <div class="work-info">
+                    <h3>Project 2 - Weather App Front Base</h3>
+                    <p>This is my second project, a Weather App front-end design, where I continued learning and practicing my web development skills. It focuses on the user interface, layout, and navigation, allowing me to explore different design elements and improve my knowledge of creating visually appealing and user-friendly websites.</p>
+                    <a href="https://github.com/Ryza111/Weather" target="_blank">View on GitHub</a>
+                </div>
+            </div>
+            <div class="work-item">
+                <img src="img/p2.png" alt="Project 2">
+                <div class="work-info">
+                    <h3>Project 3- Wvsu Single Page</h3>
+                    <p>This project is a single-page website for West Visayas State University – Lambunao Campus. It showcases the university's vision, mission, and core values, along with the different academic programs and courses offered. Through this project, I practiced organizing information, designing website layouts, and presenting important school information in a simple and user-friendly way while improving my HTML and CSS skills.</p>
+                    <a href="https://github.com/Ryza111/Wvsu_SinglePage" target="_blank">View on GitHub</a>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <script>
+        const navLinks = document.querySelectorAll(".navbar ul li a");
+
+        navLinks.forEach(link => {
+            link.addEventListener("click", function () {
+
+                navLinks.forEach(nav => {
+                    nav.classList.remove("active");
+                });
+
+                this.classList.add("active");
+            });
+        });
+    </script>
+
+</body>
+
+</html>
