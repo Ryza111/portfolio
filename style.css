@@ -1,6 +1,4 @@
 
-/* GENERAL RESET */
-
 * {
     margin: 0;
     padding: 0;
@@ -16,7 +14,6 @@ body {
     background-color: #100D2B;
     color: #F4EEFF;
 }
-
 
 /* NAVIGATION BAR */
 
@@ -47,8 +44,6 @@ body {
 
     transition: 0.3s ease;
 }
-
-/* NO GLOW WHEN HOVERING */
 
 .navbar ul li a:hover {
     background: transparent;
@@ -116,10 +111,6 @@ body {
     }
 }
 
-
-/* HOME PAGE - MATTE SAGE AESTHETIC */
-
-
 /* HOME PAGE */
 
 #home {
@@ -143,9 +134,6 @@ body {
     align-items: center;
     min-height: 85vh;
 }
-
-/* NAME AND SEE MORE BUTTON */
-
 .main {
     display: flex;
     flex-direction: column;
@@ -168,8 +156,6 @@ body {
     backdrop-filter: blur(5px);
     box-shadow: 0 5px 18px rgba(0, 0, 30, 0.15);
 }
-
-/* NAME HEADING */
 
 .main .headings {
     font-size: 3.2rem;
@@ -267,8 +253,6 @@ body {
     left: 0;
 
     width: 100%;
-
-    /* Smaller footer height */
     padding: 10px 15px;
 
     background: linear-gradient(
@@ -388,6 +372,7 @@ body {
     color: #EAFBFF;
 }
 
+
 /* EDUCATION / PROJECTS SECTION */
 
 #education {
@@ -423,7 +408,7 @@ body {
     flex-direction: column;
     align-items: center;
 
-    padding: 28px 20px 16px;
+    padding: 0 20px 16px;
 
     background: rgba(23, 22, 52, 0.95);
     border: 1px solid rgba(39, 217, 242, 0.25);
@@ -447,47 +432,191 @@ body {
 /* GALLERY IMAGE */
 
 .gallery-item img {
+    display: block;
     width: calc(100% + 40px);
     height: 220px;
 
+    max-width: none;
     margin: 0 -20px 18px;
 
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
 
-    padding: 5px;
-    box-sizing: border-box;
-
+    padding: 0;
     border: none;
     border-radius: 0;
     background: #1b1935;
+    box-sizing: border-box;
 }
 
-/* TABLET */
+/* PROJECT TITLE */
+
+.gallery-item h3 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px 0 12px;
+}
+
+/* PROJECT DESCRIPTION */
+
+.gallery-item p {
+    color: #ffffff;
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+
+    width: 100%;
+    margin: 0 auto 18px;
+    padding: 0 5px;
+}
+
+/* GITHUB BUTTON */
+
+.gallery-item a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+
+    padding: 7px 15px;
+    margin-top: auto;
+
+    border: 1px solid #27D9F2;
+    border-radius: 4px;
+
+    transition: 0.3s ease;
+}
+
+.gallery-item a:hover {
+    background: #27D9F2;
+    color: #101027;
+    box-shadow: 0 0 12px rgba(39, 217, 242, 0.4);
+}
+
+/* TABLET RESPONSIVE */
 
 @media (max-width: 992px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
     .gallery-item img {
         height: 200px;
     }
 }
 
-/* MOBILE */
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 768px) {
+
+    #education {
+        padding: 30px 8%;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 45px;
+
+        width: 100%;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .gallery-item {
+        width: 100%;
+        min-height: auto;
+        height: auto;
+
+        padding: 0 0 25px;
+
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    /* FULL-WIDTH COVER IMAGE */
+
     .gallery-item img {
-        width: calc(100% + 36px);
-        height: 230px;
-        margin: 0 -18px 18px;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 2.2 / 1;
+
+        margin: 0 0 25px;
+        padding: 0;
+
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* BIGGER TITLE */
+
+    .gallery-item h3 {
+        width: 90%;
+        font-size: 22px;
+        line-height: 1.4;
+
+        text-align: center;
+        margin: 15px auto 25px;
+    }
+
+    /* BIGGER CENTERED DESCRIPTION */
+
+    .gallery-item p {
+        width: 90%;
+        font-size: 17px;
+        line-height: 1.65;
+
+        text-align: center;
+
+        margin: 0 auto 30px;
+        padding: 0;
+    }
+
+    /* GITHUB BUTTON */
+
+    .gallery-item a {
+        font-size: 17px;
+        padding: 12px 25px;
+
+        margin: 0 auto;
+        border: 2px solid #27D9F2;
+        border-radius: 10px;
     }
 }
 
 /* SMALL PHONE */
 
 @media (max-width: 480px) {
+
+    #education {
+        padding: 25px 8%;
+    }
+
+    .gallery {
+        gap: 40px;
+    }
+
     .gallery-item img {
-        width: calc(100% + 30px);
-        height: 200px;
-        margin: 0 -15px 15px;
+        aspect-ratio: 2.2 / 1;
+    }
+
+    .gallery-item h3 {
+        font-size: 21px;
+    }
+
+    .gallery-item p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .gallery-item a {
+        font-size: 16px;
+        padding: 12px 22px;
     }
 }
 /* TECHNICAL SKILLS SECTION */
