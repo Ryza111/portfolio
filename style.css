@@ -388,175 +388,108 @@ body {
     color: #EAFBFF;
 }
 
-/* EDUCATION SECTION */
+/* EDUCATION / PROJECTS SECTION */
 
 #education {
-    margin-top: 35px;
-    padding: 25px;
-
-    background: rgba(8, 15, 48, 0.45);
-    border: 1px solid rgba(39, 217, 242, 0.2);
-    border-radius: 12px;
-
-    backdrop-filter: blur(5px);
-    box-shadow: 0 5px 18px rgba(0, 0, 30, 0.15);
-
-    transition: 0.3s;
-}
-
-#education:hover {
-    border-color: #27D9F2;
-    box-shadow: 0 5px 20px rgba(39, 217, 242, 0.2);
-}
-
-#education h2 {
-    color: #27D9F2;
-    margin-bottom: 20px;
-}
-
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 768px) {
-
-    #photo {
-        flex-direction: column;
-        padding: 20px;
-    }
-
-    #photo img {
-        width: 100%;
-        max-height: 400px;
-    }
-
-    #intro {
-        text-align: justify;
-    }
-
-    #intro h2 {
-        text-align: center;
-    }
-
-    #about {
-        padding: 30px 5%;
-    }
-}
-
-
-/* EDUCATION SECTION */
-
-#education {
+    width: 100%;
     min-height: auto;
-    height: auto;
     padding: 30px 5%;
     margin: 0;
     background: transparent;
-    color: inherit;
     border: none;
+    box-sizing: border-box;
 }
 
-/* EDUCATION GALLERY */
+/* GALLERY LAYOUT */
 
 .gallery {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     justify-content: center;
-    align-items: center;
-    gap: 40px;
+    align-items: stretch;
+    gap: 32px;
+    width: 100%;
 }
 
-/* EDUCATION CARD - NO BIG BOX */
+/* GALLERY CARD */
 
 .gallery-item {
-    width: 400px;
-    height: 300px;
+    width: 100%;
+    min-width: 0;
+    min-height: 460px;
+    height: 100%;
 
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
 
-    border: none;
-    border-radius: 0;
-    background: transparent;
-    box-shadow: none;
+    padding: 28px 20px 16px;
 
-    overflow: visible;
+    background: rgba(23, 22, 52, 0.95);
+    border: 1px solid rgba(39, 217, 242, 0.25);
+    border-radius: 10px;
+
+    box-shadow: none;
     box-sizing: border-box;
+    overflow: hidden;
+
     transition: 0.3s ease;
 }
 
-/* EDUCATION IMAGE */
+/* CARD HOVER EFFECT */
+
+.gallery-item:hover {
+    border-color: #27D9F2;
+    box-shadow: 0 0 18px rgba(39, 217, 242, 0.35);
+    transform: translateY(-4px);
+}
+
+/* GALLERY IMAGE */
 
 .gallery-item img {
-    width: 100%;
-    height: 180px;
+    width: calc(100% + 40px);
+    height: 220px;
+
+    margin: 0 -20px 18px;
 
     object-fit: contain;
     object-position: center;
 
-    padding: 0;
-    margin: 0;
+    padding: 5px;
+    box-sizing: border-box;
 
     border: none;
     border-radius: 0;
-    background: transparent;
+    background: #1b1935;
 }
 
-/* EDUCATION TITLE */
+/* TABLET */
 
-.gallery-item h3 {
-    color: #27D9F2;
-    font-size: 20px;
-    margin: 15px 0 8px;
-    text-align: center;
-}
-
-/* EDUCATION DESCRIPTION */
-
-.gallery-item p {
-    color: #ffffff;
-    font-size: 13px;
-    text-align: center;
-    padding: 0 15px;
-    margin: 0;
-}
-
-/* HOVER EFFECT */
-
-.gallery-item:hover {
-    transform: translateY(-5px);
-    border: none;
-    box-shadow: none;
-}
-
-/* RESPONSIVE */
-
-@media (max-width: 768px) {
-    .gallery-item {
-        width: 100%;
-        max-width: 400px;
+@media (max-width: 992px) {
+    .gallery-item img {
+        height: 200px;
     }
 }
 
-
-/* RESPONSIVE */
+/* MOBILE */
 
 @media (max-width: 768px) {
-    .gallery-item {
-        width: 100%;
-        max-width: 400px;
+    .gallery-item img {
+        width: calc(100% + 36px);
+        height: 230px;
+        margin: 0 -18px 18px;
     }
 }
 
-/* RESPONSIVE DESIGN */
+/* SMALL PHONE */
 
-@media (max-width: 768px) {
-    .gallery img {
-        max-width: 100%;
-        height: auto;
+@media (max-width: 480px) {
+    .gallery-item img {
+        width: calc(100% + 30px);
+        height: 200px;
+        margin: 0 -15px 15px;
     }
 }
-
 /* TECHNICAL SKILLS SECTION */
 
 #skills {
